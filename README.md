@@ -6,7 +6,6 @@ Transforming financial fraud data into constellation-style visual art using mach
 
 An experimental project where I tried to turn fraud transaction data into something visual instead of only looking at charts, metrics, and classification results.
 
-![Fraud Constellation Galaxy](fraud_constellation_cover.png)
 
 ---
 
