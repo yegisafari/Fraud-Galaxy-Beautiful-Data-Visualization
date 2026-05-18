@@ -3,64 +3,65 @@ Transforming financial fraud data into constellation-style visual art using mach
 
 # 🌌 Fraud Constellation Galaxy
 
-A small experiment where I tried to turn fraud detection data into something that feels more visual and alive instead of just charts and metrics.
+
+An experimental project where I tried to turn fraud transaction data into something visual instead of only looking at charts, metrics, and classification results.
 
 ![Fraud Constellation Galaxy](fraud_constellation_cover.png)
 
 ---
 
-I originally started this in Google Colab as a normal fraud detection project using the PaySim transaction dataset.
+This project started in Google Colab as a normal fraud detection experiment.
 
-At first, I focused on the machine learning side of the project:
-- loading and preprocessing transaction data
-- handling imbalanced classes
-- training an XGBoost model
-- experimenting with SMOTE
-- tuning thresholds
-- checking ROC curves, confusion matrices, recall, precision, and F1-score
+I was working with transaction data and testing machine learning ideas, but after a while I became more interested in the visual patterns inside the data itself.
 
-The dataset was highly imbalanced, so one of the biggest challenges was improving fraud detection without creating too many false positives.
+So instead of stopping at ROC curves and confusion matrices, I started experimenting with turning transactions into particles, stars, and geometric structures.
 
-While working on the data in Colab, I became more interested in the patterns themselves.
-
-Instead of only looking at tables and evaluation metrics, I started experimenting with mapping transactions into spatial structures using Python and Matplotlib.
-
-That eventually turned into this visualization.
-
-In this galaxy:
-- normal transactions become background particles
-- fraud transactions appear as brighter stars
-- suspicious behaviors connect together like constellations
-
-The final result became less about building a perfect classifier and more about exploring what hidden financial behavior could look like visually.
-
----
-
-Most of the visualization was built directly in Google Colab using:
-- NumPy
-- Pandas
-- Matplotlib
-
-I experimented with:
-- polar-style coordinate mapping
-- randomized spatial distributions
-- geometric fraud connections
-- layered scatter plots
-- glow effects
-- and different galaxy-inspired color palettes
-
-I wanted the final image to feel somewhere between:
+The final result became a mix of:
+- fraud detection
 - data visualization
-- anomaly detection
+- pattern exploration
 - and computational art
 
 ---
 
-The machine learning side of the project uses:
+## What I did in Colab
+
+I loaded a subset of transaction data using Pandas and focused only on a few columns that felt visually interesting:
+- transaction amount
+- transaction step/time
+- fraud labels
+- transaction type
+
+After cleaning the data, I sampled part of the dataset and started transforming numerical values into spatial coordinates.
+
+Using NumPy and Matplotlib, I mapped:
+- transaction amounts → radial distance
+- transaction timing → angular position
+- fraud labels → brighter highlighted points
+
+Then I experimented with:
+- polar-style coordinate systems
+- randomized galaxy distributions
+- constellation-like line connections
+- glow effects
+- layered scatter plots
+- and different galaxy-inspired color palettes
+
+At some point the project stopped feeling like a normal machine learning notebook and started feeling more like building a small digital universe from financial behavior.
+
+---
+
+## Machine Learning Side
+
+Alongside the visualization work, I also experimented with fraud detection techniques using:
 - XGBoost
 - SMOTE
 - threshold tuning
 - ROC-AUC evaluation
+- confusion matrices
+- recall optimization
+
+The dataset was highly imbalanced, so one of the main challenges was improving fraud detection without producing too many false positives.
 
 Final model performance:
 - ROC-AUC ≈ 0.96
@@ -68,7 +69,19 @@ Final model performance:
 
 ---
 
-Tools used:
+## Visualization Concept
+
+In the final visualization:
+- normal transactions become background galaxy particles
+- fraud transactions appear as brighter stars
+- suspicious activity forms constellation-like structures
+
+I liked the idea that hidden fraud patterns could look almost cosmic when mapped spatially.
+
+---
+
+## Tools Used
+
 - Python
 - Google Colab
 - Pandas
@@ -80,7 +93,7 @@ Tools used:
 ---
 
 The notebook contains both:
-- the fraud detection workflow
+- the fraud detection experiments
 - and the galaxy visualization generation process
 
 ---
